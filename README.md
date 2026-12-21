@@ -5,13 +5,15 @@
 We prove Zelinsky's Conjecture 36 (Integers 23 (2023), A13, p. 17) by grouping prime divisors of (n!)^n+1 by multiplicative order and showing that the product of p/(p−1) over these distinct primes tends to one. For (n!)^m±1 the same limit holds uniformly for 1 ≤ m ≤ n^A with any fixed A > 0, with error O_A((log log n)^2/log n). Our general bound depends only on the distinct prime divisors of the exponent.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25464242](https://doi.org/10.5281/zenodo.25464242)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25464241](https://doi.org/10.5281/zenodo.25464241)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [zelinsky-2023-conjecture-36](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-2023-conjecture-36?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Zelinsky's conjecture on the prime divisors of factorial powers plus one. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-2023-conjecture-36?version=2
+Haobo Ma, Wenlin Zhang (2026). Zelinsky's conjecture on the prime divisors of factorial powers plus one. Mathesis, version 2. https://doi.org/10.5281/zenodo.25464242
 
 ## Statement progress
 
