@@ -1,0 +1,3 @@
+For 2 <= n <= 48, prime divisors p <= n^3 satisfy p > n and ord_p(n!) divides gcd(2n,p-1).
+With epsilon = 1/4: 49 near n, 5 middle-range with small order, and 44 middle-range with large order (counting pairs (n,p)).
+Complete factorizations for 2 <= n <= 5 give 4 pairs (n,p) above n^3.

@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "zelinsky-2023-conjecture-36"
+}

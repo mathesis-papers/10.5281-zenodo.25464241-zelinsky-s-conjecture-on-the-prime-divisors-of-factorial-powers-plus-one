@@ -1,0 +1,23 @@
+{
+  "id": "zelinsky-2023-conjecture-36",
+  "revision": 2,
+  "problem_ids": [
+    "zelinsky-2023-conjecture-36"
+  ],
+  "topic": "Zelinsky's Conjecture 36 on the distinct-prime Euler product of factorial powers plus one",
+  "title": "Zelinsky's conjecture on the prime divisors of factorial powers plus one",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We prove Zelinsky's Conjecture 36 (Integers 23 (2023), A13, p. 17) by grouping prime divisors of (n!)^n+1 by multiplicative order and showing that the product of p/(p−1) over these distinct primes tends to one. For (n!)^m±1 the same limit holds uniformly for 1 ≤ m ≤ n^A with any fixed A > 0, with error O_A((log log n)^2/log n). Our general bound depends only on the distinct prime divisors of the exponent.",
+  "summary": "Corollary 2 includes Zelinsky's limit, proved in Lean by ZelinskyFactorialPower.result. The written proof gives a uniform bound for both signs and varying exponents, a scaled factorial corollary and a minus-sign obstruction.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/74acadd20e08e9582da3ab1767a129b2145a8695/D5/S3/Arith/Abundancy/ZelinskyFactorialPower.lean#L450"
+}

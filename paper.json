@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 67675,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "2be094ed300095b9ebfa98d77c7633d3a5ab4c44ae2fb8875feeb85f3703e920",
+      "sha256": "2be094ed300095b9ebfa98d77c7633d3a5ab4c44ae2fb8875feeb85f3703e920"
+    },
+    "source": {
+      "bytes": 7086,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "b2609da3af26e0a5063f5c03e598a9775a63f9eff94c195ac506ef7bd02497f7",
+      "sha256": "b2609da3af26e0a5063f5c03e598a9775a63f9eff94c195ac506ef7bd02497f7"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove Zelinsky's Conjecture 36 (Integers 23 (2023), A13, p. 17) by grouping prime divisors of (n!)^n+1 by multiplicative order and showing that the product of p/(p−1) over these distinct primes tends to one. For (n!)^m±1 the same limit holds uniformly for 1 ≤ m ≤ n^A with any fixed A > 0, with error O_A((log log n)^2/log n). Our general bound depends only on the distinct prime divisors of the exponent.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "74acadd20e08e9582da3ab1767a129b2145a8695",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/74acadd20e08e9582da3ab1767a129b2145a8695/D5/S3/Arith/Abundancy/ZelinskyFactorialPower.lean#L450"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 67675,
+      "sha256": "2be094ed300095b9ebfa98d77c7633d3a5ab4c44ae2fb8875feeb85f3703e920",
+      "url": "/api/v1/collected-papers/zelinsky-2023-conjecture-36/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T21:34:26.995492432Z",
+    "record": "zelinsky-2023-conjecture-36",
+    "repository_name": "10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one",
+    "source": {
+      "bytes": 7086,
+      "sha256": "b2609da3af26e0a5063f5c03e598a9775a63f9eff94c195ac506ef7bd02497f7",
+      "url": "/api/v1/collected-papers/zelinsky-2023-conjecture-36/files/source?version=2"
+    },
+    "title": "Zelinsky's conjecture on the prime divisors of factorial powers plus one",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T21:34:26.995492432Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "zelinsky-2023-conjecture-36"
+  }
+}

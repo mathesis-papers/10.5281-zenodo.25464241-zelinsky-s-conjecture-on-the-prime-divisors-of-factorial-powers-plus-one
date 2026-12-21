@@ -1,0 +1,203 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Zelinsky's conjecture on the prime divisors of factorial powers plus one},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Factorial powers; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Zelinsky's conjecture on the prime divisors of\\ factorial powers plus one}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\
+\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove Zelinsky's Conjecture~36 (\emph{Integers} 23 (2023), A13, p.~17)
+by grouping prime divisors of $(n!)^n+1$ by multiplicative order and
+showing that the product of $p/(p-1)$ over these distinct primes tends to one.
+For $(n!)^m\pm1$ the same limit holds uniformly for $1\le m\le n^A$
+with any fixed $A>0$, with error $O_A((\log\log n)^2/\log n)$.
+Our general bound depends only on the distinct prime divisors of the exponent.
+\end{abstract}
+
+\section{The limit and its range}
+For positive integers $u$, write
+\[
+ h(u)=\frac{\sigma(u)}u=\sum_{v\mid u}\frac1v,\qquad
+ H(u)=\prod_{p\mid u}\frac p{p-1},\qquad
+ \operatorname{rad}(u)=\prod_{p\mid u}p .
+\]
+Here $\sigma$ sums the positive divisors, $p$ runs over distinct primes
+and empty products equal one. Expanding the geometric series at each prime
+gives $1\le h(u)\le H(u)$, as in \cite[pp.~2--3]{Z}.
+All logarithms are natural.
+
+Zelinsky \cite[Conjecture~36, p.~17]{Z} writes
+\textquotedblleft We have $\lim_{n\to\infty}H((n!)^n+1)=1$.\textquotedblright{}
+His Theorem~31 on p.~16 handles increasing sequences of integers free of prime factors
+at most $n$ and eventually smaller than $n^{Cn}$ for fixed $C$.
+Here the logarithm is at least $n\lfloor n/2\rfloor\log(n/2)$.
+We retain the exclusion of small primes and apply a size bound separately
+to each multiplicative order.
+
+\begin{theorem}\label{uniform}
+Fix $C>0$. Let $n$ be a sufficiently large integer and let $a\ge2$
+be an integer divisible by every prime at most $n$, with
+$\log a\le Cn\log n$. For a positive integer $m$ put
+\[
+ L=\log\max\{\log n,\log\operatorname{rad}(2m)\}.
+\]
+Uniformly for $L\le\log n$ and either sign,
+\[
+ 0\le\log H(a^m\pm1)\ll_C\frac{L\log\log n}{\log n}.
+\]
+\end{theorem}
+
+\begin{corollary}\label{limit}
+If $L\log\log n=o(\log n)$, both $H((n!)^m\pm1)$ and
+$h((n!)^m\pm1)$ tend to one. For $m\le n^A$ with fixed $A>0$
+both differ from one by $O_A((\log\log n)^2/\log n)$.
+In particular $H((n!)^n+1)\to1$.
+\end{corollary}
+\begin{proof}
+Take $a=n!$, so $\log a\le n\log n$. For $m\le n^A$,
+$\log\operatorname{rad}(2m)\le\log 2+A\log n$.
+Use $e^t-1=O(t)$ as $t\to0$ and squeeze $h$ between $1$ and $H$.
+\end{proof}
+
+\section{Summing over orders}
+Erd\H{o}s \cite[pp.~44--45]{E} split the prime divisors of $2^m-1$
+by order. Product bounds and harmonic sums for individual orders occur
+in Cilleruelo and Luca \cite[Lemma~3.2, pp.~59--60]{CL} for repunits.
+See also Faye \cite[\S4.3, Lemma~24]{F} for $X^m-1$ and
+Bai \cite[Lemmas~3.3--3.4]{B} for sums of powers.
+For a growing base we use the lower bound $p>n$ twice, first to
+count primes of a given order and then to estimate their contribution
+near $n$.
+
+\begin{proof}[Proof of Theorem~\ref{uniform}]
+Write $N=a^m\pm1$. Every prime $p\mid N$ exceeds $n$ and the order
+$d$ of $a$ modulo $p$ divides both $2m$ and $p-1$, since
+$a^{2m}\equiv1\pmod p$ and the group of units has order $p-1$. We bound
+$\log H(N)\le\sum_{p\mid N}1/(p-1)\le2\sum_{p\mid N}1/p$.
+If $r_d$ primes dividing $N$ have order $d$, their product divides $a^d-1$, so
+\[
+ r_d\log n\le d\log a,\qquad r_d\le Cnd.
+\]
+They are of the form $1+kd$ with distinct positive integers $k$.
+Ordering the $k$ gives, for $r_d>0$,
+\begin{equation}\label{class}
+ \sum_{\substack{p\mid N\\\operatorname{ord}_p(a)=d}}\frac1p
+ \le\frac1d\sum_{k=1}^{r_d}\frac1k
+ \le\frac{1+\log r_d}{d}\ll_C\frac{\log n+\log d}{d}.
+\end{equation}
+
+\noindent\textbf{A weighted divisor bound.}
+Put $X=e^L$ and $\delta=1/L$, so $\delta\le1/4$ for large $n$.
+We claim
+\begin{equation}\label{weight}
+ \sum_{d\mid 2m}d^{-1+\delta}
+ \le\prod_{q\mid 2m}(1-q^{-1+\delta})^{-1}\ll L^3 ,
+\end{equation}
+where $q$ runs over primes. The logarithm of the product is
+$\sum_{q\mid2m}q^{-1+\delta}+O(1)$, since the terms of degree at least
+two sum to $O(\sum_{j\ge2}j^{-3/2})$. For $q\le X$ we have
+$q^\delta\le e$, so Mertens' reciprocal-prime theorem \cite{M} bounds
+this part by $e\log\log X+O(1)=e\log L+O(1)$.
+There are at most $X/\log X$ remaining primes, since
+$\log\operatorname{rad}(2m)\le X$. Each contributes at most $e/X$.
+Exponentiating proves \eqref{weight}, since $e<3$.
+
+\smallskip\noindent\textbf{Large orders.}
+Set $D=\exp(14L\log\log n)$. For $d>D$, the inequality
+$\log d\le 2L d^{\delta/2}$ and $L\le\log n$ give
+\[
+ \sum_{\substack{d\mid 2m\\d>D}}\frac{\log n+\log d}{d}
+ \ll (\log n)D^{-\delta/2}\sum_{d\mid2m}d^{-1+\delta}
+ \ll (\log n)^{-6}L^3\le(\log n)^{-3}.
+\]
+This controls all large orders by \eqref{class},
+even when the prime powers in $m$ are large.
+
+\smallskip\noindent\textbf{Small orders.}
+At most $Cn\sum_{d\le D}d\ll_C nD^2$ primes have order at most $D$.
+Those above $nD^3$ contribute $O_C(1/D)$. For the rest, each interval
+$(x,2x]$ with $x=2^j n$, $j\ge0$ integral, contributes at most
+$2\log 2/\log n$. Indeed, the product of its primes divides
+$\binom{2x}{x}\le4^x$, so their number is at most $x\log4/\log x$.
+At most $\lceil3\log D/\log 2\rceil$ such intervals cover $(n,nD^3]$.
+The resulting bound $O(\log D/\log n)$ absorbs both tails, proving
+the theorem.
+\end{proof}
+
+\section{Consequences and a boundary example}
+\begin{corollary}
+Fix positive integers $b,c,r$. If $L\log\log n=o(\log n)$ and
+$u_n=c((r n!/(bc))^m\pm1)$, then
+$H(u_n)\to H(c)$ and $h(u_n)\to h(c)$.
+\end{corollary}
+\begin{proof}
+For large $n$, $(bc)^2\mid n!$ and every prime $p\le n$ divides
+$n!/(bc)$. If $p\mid bc$, one copy remains, and otherwise division
+removes none. Thus $a=r n!/(bc)$ satisfies Theorem~\ref{uniform}
+and $a^m\pm1$ is coprime to $c$. Both functions are multiplicative
+on coprime arguments, giving the limits. At $m=1$ this recovers
+Zelinsky's Theorem~29 and, with $c=1$, Theorem~30 \cite[p.~15]{Z}.
+\end{proof}
+
+The unrestricted minus-sign extension fails. For $m=(n^2)!$, every
+prime $n<p\le n^2$ has $p-1\mid m$, hence divides $(n!)^m-1$ by
+Fermat's theorem. Therefore
+\[
+ \log H((n!)^m-1)\ge\sum_{n<p\le n^2}\frac1p=\log 2+o(1)
+\]
+by Mertens' theorem. The limits here give no comparison of successive
+terms as in \cite[Conjectures~32--35, p.~16]{Z}.
+
+\paragraph{Verification.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/74acadd20e08e9582da3ab1767a129b2145a8695/D5/S3/Arith/Abundancy/ZelinskyFactorialPower.lean#L450}{\texttt{ZelinskyFactorialPower.result}}
+proves the last limit of Corollary~\ref{limit}, with the plus sign
+and $m=n$. The uniform bound, its extensions and the example have
+written proofs above. The accompanying arithmetic check tests the orders
+for the plus sign and $m=n$ at $2\le n\le48$, $p\le n^3$, with complete
+factorizations for $2\le n\le5$.
+
+\begin{thebibliography}{9}
+\bibitem{Z} J.~Zelinsky, \emph{On the small prime factors of a non-deficient
+number}, Integers \textbf{23} (2023), A13.
+\href{https://doi.org/10.5281/zenodo.7625101}{doi:10.5281/zenodo.7625101}.
+\bibitem{E} P.~Erd\H{o}s, \emph{On the sum $\sum_{d\mid 2^n-1}d^{-1}$},
+Israel J. Math. \textbf{9} (1971), 43--48.
+\href{https://doi.org/10.1007/BF02771618}{doi:10.1007/BF02771618}.
+\bibitem{CL} J.~Cilleruelo and F.~Luca, \emph{Repunit Lehmer numbers},
+Proc. Edinb. Math. Soc. \textbf{54} (2011), 55--65.
+\href{https://doi.org/10.1017/S0013091509000455}{doi:10.1017/S0013091509000455}.
+\bibitem{F} B.~Faye, \emph{Diophantine equations with arithmetic functions
+and binary recurrences sequences}, thesis,
+\href{https://arxiv.org/abs/1712.04345v1}{arXiv:1712.04345v1} (2017).
+\bibitem{B} H.~Bai, \emph{Diophantine equations involving Euler function},
+\href{https://arxiv.org/abs/2001.08246v1}{arXiv:2001.08246v1} (2020).
+\bibitem{M} F.~Mertens, \emph{Ein Beitrag zur analytischen Zahlentheorie},
+J. Reine Angew. Math. \textbf{78} (1874), 46--62.
+\href{https://doi.org/10.1515/crll.1874.78.46}{doi:10.1515/crll.1874.78.46}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative
+Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:zelinsky-2023-conjecture-36:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "74acadd20e08e9582da3ab1767a129b2145a8695",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/74acadd20e08e9582da3ab1767a129b2145a8695/D5/S3/Arith/Abundancy/ZelinskyFactorialPower.lean#L450"
+      },
+      "lineage": "collected:zelinsky-2023-conjecture-36:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zelinsky-2023-conjecture-36",
+      "scope": "in_scope",
+      "statement": "Fix $C>0$. Let $n$ be a sufficiently large integer and let $a\\ge2$\nbe an integer divisible by every prime at most $n$, with\n$\\log a\\le Cn\\log n$. For a positive integer $m$ put\n\\[\n L=\\log\\max\\{\\log n,\\log\\operatorname{rad}(2m)\\}.\n\\]\nUniformly for $L\\le\\log n$ and either sign,\n\\[\n 0\\le\\log H(a^m\\pm1)\\ll_C\\frac{L\\log\\log n}{\\log n}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Zelinsky's conjecture on the prime divisors of factorial powers plus one",
+      "toolchain": null,
+      "version": 2,
+      "work": "zelinsky-2023-conjecture-36"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:zelinsky-2023-conjecture-36:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "74acadd20e08e9582da3ab1767a129b2145a8695",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/74acadd20e08e9582da3ab1767a129b2145a8695/D5/S3/Arith/Abundancy/ZelinskyFactorialPower.lean#L450"
+      },
+      "lineage": "collected:zelinsky-2023-conjecture-36:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zelinsky-2023-conjecture-36",
+      "scope": "in_scope",
+      "statement": "If $L\\log\\log n=o(\\log n)$, both $H((n!)^m\\pm1)$ and\n$h((n!)^m\\pm1)$ tend to one. For $m\\le n^A$ with fixed $A>0$\nboth differ from one by $O_A((\\log\\log n)^2/\\log n)$.\nIn particular $H((n!)^n+1)\\to1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Zelinsky's conjecture on the prime divisors of factorial powers plus one",
+      "toolchain": null,
+      "version": 2,
+      "work": "zelinsky-2023-conjecture-36"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:zelinsky-2023-conjecture-36:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "74acadd20e08e9582da3ab1767a129b2145a8695",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/74acadd20e08e9582da3ab1767a129b2145a8695/D5/S3/Arith/Abundancy/ZelinskyFactorialPower.lean#L450"
+      },
+      "lineage": "collected:zelinsky-2023-conjecture-36:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zelinsky-2023-conjecture-36",
+      "scope": "in_scope",
+      "statement": "Fix positive integers $b,c,r$. If $L\\log\\log n=o(\\log n)$ and\n$u_n=c((r n!/(bc))^m\\pm1)$, then\n$H(u_n)\\to H(c)$ and $h(u_n)\\to h(c)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Zelinsky's conjecture on the prime divisors of factorial powers plus one",
+      "toolchain": null,
+      "version": 2,
+      "work": "zelinsky-2023-conjecture-36"
+    }
+  ]
+}
